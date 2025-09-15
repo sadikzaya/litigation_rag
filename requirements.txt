@@ -1,0 +1,23 @@
+# For interacting with AWS and Cloudflare R2
+# boto3
+
+# For securely managing API keys
+python-dotenv
+
+# Core library for intelligent document parsing
+unstructured[pdf]
+
+# The library needed for detecting file types for unstructured
+# python-magic-bin
+
+# Fix: replace the package with the normal python-magic + system library (macOS already ships the required libmagic).
+
+python-magic==0.4.27
+
+# For interacting with the Gemini API
+google-generativeai
+
+# For local vector database
+chromadb
+# For local embedding models
+sentence-transformers

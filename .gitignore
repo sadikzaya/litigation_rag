@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Generated data folders
+processed_documents/
+local_vector_db/
+
+# Virtual environment
+venv/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+
+*.pyc
